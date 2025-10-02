@@ -1,0 +1,120 @@
+.smd-sales-layout{
+    margin: 0 112px;
+    
+}
+.footer{
+    font-family: "Roboto";
+    font-family: 400;
+    font-size: "16px";
+    line-height: "26px";
+   
+ 
+    }
+    .dog-footer{
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        margin-right: 15%;
+        
+    }
+  
+    .css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input {
+        font: inherit;
+        letter-spacing: inherit;
+        color: currentColor;
+        padding: 4px 0 5px;
+        border: 0;
+        box-sizing: content-box;
+        background: none;
+        height: 1.4375em;
+        margin: 0;
+        -webkit-tap-highlight-color: transparent;
+        display: block;
+        min-width: 0;
+        width: 100%;
+        -webkit-animation-name: mui-auto-fill-cancel;
+        animation-name: mui-auto-fill-cancel;
+        -webkit-animation-duration: 10ms;
+        animation-duration: 10ms;
+        padding: 16.5px 14px;
+        border: 1px solid red;
+    }
+
+
+    .header2 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 80px;
+        padding: 0 2rem;
+        background-color: var(--mainColor);
+        color: var(--textColor);
+        z-index: 1;
+    }
+    
+    nav a {
+        margin: 0 1rem;
+        color: var(--textColor);
+        text-decoration: none;
+    }
+    
+    nav a:hover {
+        color: var(--secondaryColor);
+    }
+    
+    .header2 .nav-btn {
+        padding: 5px;
+        cursor: pointer;
+        background: transparent;
+        border: none;
+        outline: none;
+        color: var(--textColor);
+        visibility: hidden;
+        opacity: 0;
+        font-size: 1.8rem;
+    }
+    
+    .header2 div,
+    nav {
+        display: flex;
+        align-items: center;
+    }
+    
+    @media only screen and (max-width: 1100px) {
+        .header2 .nav-btn {
+            visibility: visible;
+            opacity: 1;
+        }
+    
+        .header2 nav {
+            position: fixed;
+            top: -100vh;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            gap: 1.5rem;
+            z-index: 1;
+            background-color:#000958;
+            transition: 1s;
+        }
+    
+        .header2 .responsive_nav {
+            transform: translateY(100vh);
+        }
+    
+        nav .nav-close-btn {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+        }
+    
+        nav a {
+            font-size: 1.5rem;
+        }
+    }
+    

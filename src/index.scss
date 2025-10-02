@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&display=swap,https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: "Roboto", "Poppins";
+  font-family: "Roboto", "Poppins";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+.App {
+  width: 100%;
+  background-image: url("../public/contact-page/Contactus3.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  // background-position: center;
+}
+.MuiButton-root {
+  font-family: "Roboto", "Poppins" !important;
+  text-transform: capitalize;
+}
+
+.footer {
+  font-family: "Roboto";
+  font-family: 400;
+  font-size: "16px";
+  line-height: "26px";
+  color: "#757575" !important;
+}
+.homapage-main-div {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.service-main-div {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+// Pricing Page
+.main-pricing-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+// Pricing
+.main-pricing-pag {
+  display: "flex";
+  align-items: center;
+  justify-content: center;
+  width: "100%";
+}
+.services-image {
+  margin-top: 20px;
+  max-width: 90%;
+  height: auto;
+}
