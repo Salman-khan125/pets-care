@@ -31,7 +31,7 @@ function CustomerTrust() {
           Why Customer Trust Us
         </Typography>
         <Typography variant="p" className="what-wedo-para">
-          Customers trust Pets Help Squad because the platform is 100% compliant
+          Customers trust Pets Care because the platform is 100% compliant
           with the guidelines set by RSPCA and the Animal Welfare Act,
           demonstrating a commitment to animal welfare. Additionally, Pets Help
           Squad provides a range of services related to pets, making it a

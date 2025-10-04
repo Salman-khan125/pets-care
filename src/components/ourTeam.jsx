@@ -33,12 +33,12 @@ function OurTeam() {
           Our Team
         </Typography>
         <Typography variant="p" className="our-team-para">
-          At Pets Help Squad, we collaborate with a network of passionate and
+          At Pets Care, we collaborate with a network of passionate and
           skilled professionals from across the UK to ensure that your pets
           receive the best care possible. While our team members may vary based
           on location and availability, we are united by our dedication to
-          providing exceptional pet care services. Get to know some of the
-          professionals who may be part of your pet care journey:
+          providing exceptional Pets Care services. Get to know some of the
+          professionals who may be part of your Pets Care journey:
         </Typography>
         <Grid container spacing={2} marginTop={5}>
           <Grid
@@ -161,7 +161,7 @@ function OurTeam() {
               Our customer support team is here to assist you every step of the
               way. From answering your questions to helping you find the right
               service provider, they strive to provide friendly and helpful
-              assistance to ensure your experience with Pets Help Squad is a
+              assistance to ensure your experience with Pets Care is a
               positive one.
             </p>
           </Grid>
@@ -201,7 +201,7 @@ function OurTeam() {
 
             <p className="our-mission-para">
               We work with a diverse range of professionals, each with their own
-              expertise and passion for pet care. Rest assured that whoever you
+              expertise and passion for Pets Care. Rest assured that whoever you
               choose from our network, you'll be partnering with a trusted
               professional committed to providing excellent service for you and
               your pets.

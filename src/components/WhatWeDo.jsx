@@ -46,7 +46,7 @@ function WhatWeDo() {
             What We Do
           </Typography>
           <p className="customer-para">
-            At Pets Help Squad, we offer a comprehensive array of pet care
+            At Pets Care, we offer a comprehensive array of Pets Care
             services tailored to you and your cherished pets. From professional
             grooming services brought right to your doorstep, dependable pet
             sitting solutions encompassing day care, boarding, and drop-in
@@ -55,8 +55,8 @@ function WhatWeDo() {
             of your furry companions. Moreover, our convenient pet products
             marketplace provides a diverse selection of food, toys, grooming
             supplies, and accessories. With our dedicated customer support team
-            on hand to assist you at every stage, Pets Help Squad stands as your
-            trusted partner in pet care. Join us today and discover the Pets
+            on hand to assist you at every stage, Pets Care stands as your
+            trusted partner in Pets Care. Join us today and discover the Pets
             Help Squad difference firsthand!
           </p>
         </Grid>

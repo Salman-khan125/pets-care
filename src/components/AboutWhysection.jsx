@@ -218,7 +218,7 @@ function AboutWhySection() {
               }}
             >
               If you're looking for a reliable and professional pet grooming
-              service near you, look no further than Pets Help Squad Our
+              service near you, look no further than Pets Care Our
               experienced and trained groomers provide a variety of grooming
               services for all types of pets, including dogs, cats, rabbits, and
               more.

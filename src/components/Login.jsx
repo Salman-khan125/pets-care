@@ -14,31 +14,31 @@ const Login = ({ setUserData }) => {
     handleSubmit,
     formState: { errors },
   } = useForm();
-  const businessName = "Pet Help Squad";
+  // const businessName = Pets Care;
 
   const onSubmit = async (formValues) => {
-    formValues.business_name = businessName;
-    formValues.companyShortCode = "PHS";
-    try {
-      const response = await fetch(`${BASE_API}auth/signin`, {
-        method: "PUT",
-        headers: {
-          "Content-type": "application/json",
-          accept: "application/json",
-        },
-        body: JSON.stringify(formValues),
-      });
-      const responseData = await response.json();
-      setUserData(responseData?.data?.user);
-      if (responseData.data?.user !== null) {
-        toast.success(responseData?.message ?? `SignIn Successfully!`);
-        navigate(`/status`);
-        reset();
-      }
-    } catch (error) {
-      const errMsg = error?.message;
-      toast.error(errMsg);
-    }
+    // formValues.business_name = businessName;
+    // formValues.companyShortCode = "PHS";
+    // try {
+    //   const response = await fetch(`${BASE_API}auth/signin`, {
+    //     method: "PUT",
+    //     headers: {
+    //       "Content-type": "application/json",
+    //       accept: "application/json",
+    //     },
+    //     body: JSON.stringify(formValues),
+    //   });
+    //   const responseData = await response.json();
+    //   setUserData(responseData?.data?.user);
+    //   if (responseData.data?.user !== null) {
+    //     toast.success(responseData?.message ?? `SignIn Successfully!`);
+    //     navigate(`/status`);
+    //     reset();
+    //   }
+    // } catch (error) {
+    //   const errMsg = error?.message;
+    //   toast.error(errMsg);
+    // }
 
     //   if (response.ok) {
     //     const responseData = await response.json();

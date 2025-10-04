@@ -21,8 +21,8 @@ export const ServicePage = () => {
         Services
       </Typography>
       <Box className="services-para">
-        Welcome to Pets Help Squad! We offer a comprehensive range of services
-        to cater to all your pet care needs. Our dedicated team of professionals
+        Welcome to Pets Care! We offer a comprehensive range of services
+        to cater to all your Pets Care needs. Our dedicated team of professionals
         is here to provide top-quality care and support for your beloved pets.
         Explore our services below:
       </Box>

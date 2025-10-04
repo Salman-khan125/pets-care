@@ -10,7 +10,7 @@ const cardData = [
 
     image: "../contact-page/call.svg",
 
-    info: "0044330 043 1210",
+    info: "+923140912800",
   },
   {
     id: 2,
@@ -18,7 +18,7 @@ const cardData = [
     title: "Write email",
 
     image: "../contact-page/msg.svg",
-    info: "info@petshelpsquad.co.uk",
+    info: "salmankhaneul@gmail.com",
   },
   {
     id: 3,
@@ -26,9 +26,9 @@ const cardData = [
     title: "Visit anytime",
     image: "../contact-page/locations.svg",
 
-    info: "36-38 Cornhill, London, England, EC3V 3NG, United Kingdom location",
+    info: "",
     location:
-      "https://www.google.com/maps/search/Unit+8,+Northgate+Industrial+Park,+Collier+Row+Road,+Romford,+England,+RM5+2BG/@51.5933085,0.1421018,17z?entry=ttu",
+      "https://www.google.com/maps/",
   },
 ];
 

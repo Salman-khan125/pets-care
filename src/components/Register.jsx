@@ -23,43 +23,43 @@ const Register = () => {
   const [isSuccessMessage, setIsSuccessMessage] = useState("");
 
   // const password = watch("password", "");
-  const businessName = "Pet Help Squad";
+  // const businessName = Pets Care;
   const onSubmit = (formValues) => {
-    formValues.business_name = businessName;
-    if (formValues.password !== formValues.password_confirmation) {
-      setIsErrorMessage("Password and Confirm Password do not match");
-      return;
-    }
+    // formValues.business_name = businessName;
+    // if (formValues.password !== formValues.password_confirmation) {
+    //   setIsErrorMessage("Password and Confirm Password do not match");
+    //   return;
+    // }
 
-    fetch(
-      "https://2058-2407-d000-d-812d-c68e-a05b-7ce3-f641.ngrok-free.app/auth/signup",
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(formValues),
-      }
-    )
-      .then((response) => response.json())
-      .then((responseData) => {
-        if (responseData.status === true) {
-          const user = responseData.data.user;
-          console.log("User Data:", user);
-          setIsSuccessMessage(responseData.msg);
-          setIsErrorMessage(""); // Clear any previous error messages
-          reset(); // Reset the form
-        } else {
-          console.error("Registration Failed");
-          setIsErrorMessage(responseData.msg);
-          setIsSuccessMessage(""); // Clear any previous success messages
-        }
-      })
-      .catch((error) => {
-        console.error("Fetch Error:", error);
-        setIsErrorMessage("An error occurred while submitting the form");
-        setIsSuccessMessage("");
-      });
+    // fetch(
+    //   "https://2058-2407-d000-d-812d-c68e-a05b-7ce3-f641.ngrok-free.app/auth/signup",
+    //   {
+    //     method: "POST",
+    //     headers: {
+    //       "Content-Type": "application/json",
+    //     },
+    //     body: JSON.stringify(formValues),
+    //   }
+    // )
+    //   .then((response) => response.json())
+    //   .then((responseData) => {
+    //     if (responseData.status === true) {
+    //       const user = responseData.data.user;
+    //       console.log("User Data:", user);
+    //       setIsSuccessMessage(responseData.msg);
+    //       setIsErrorMessage(""); // Clear any previous error messages
+    //       reset(); // Reset the form
+    //     } else {
+    //       console.error("Registration Failed");
+    //       setIsErrorMessage(responseData.msg);
+    //       setIsSuccessMessage(""); // Clear any previous success messages
+    //     }
+    //   })
+    //   .catch((error) => {
+    //     console.error("Fetch Error:", error);
+    //     setIsErrorMessage("An error occurred while submitting the form");
+    //     setIsSuccessMessage("");
+    //   });
   };
   useEffect(() => {
     const timeoutId = setTimeout(() => {
@@ -300,7 +300,7 @@ const Register = () => {
                   className="input-yourname"
                   label="Business Name"
                   disabled
-                  defaultValue="Pet Help Squad"
+                  defaultValue=Pets Care
                   {...register("business_name")}
                 />
               </Grid>

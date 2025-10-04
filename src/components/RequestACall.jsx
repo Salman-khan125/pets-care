@@ -50,26 +50,26 @@ function RequestACall() {
     reset, // Add form reset function from react-hook-form
   } = useForm();
   const onSubmit = async (formValues) => {
-    console.log(formValues);
-    try {
-      const response = await axios?.post(
-        `${BASE_API_ENQUIRY}/enquiries`,
-        formValues,
-        {
-          headers: {
-            "x-api-key": BASE_API_ENQUIRY_API_KEY,
-          },
-        }
-      );
-      enqueueSnackbar(response?.data?.message, {
-        variant: "success",
-      });
-      reset?.();
-    } catch (error) {
-      enqueueSnackbar(error?.data?.message, {
-        variant: "error",
-      });
-    }
+    // console.log(formValues);
+    // try {
+    //   const response = await axios?.post(
+    //     `${BASE_API_ENQUIRY}/enquiries`,
+    //     formValues,
+    //     {
+    //       headers: {
+    //         "x-api-key": BASE_API_ENQUIRY_API_KEY,
+    //       },
+    //     }
+    //   );
+    //   enqueueSnackbar(response?.data?.message, {
+    //     variant: "success",
+    //   });
+    //   reset?.();
+    // } catch (error) {
+    //   enqueueSnackbar(error?.data?.message, {
+    //     variant: "error",
+    //   });
+    // }
   };
 
   useEffect(() => {

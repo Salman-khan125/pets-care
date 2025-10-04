@@ -43,7 +43,7 @@ export const AppFooter = () => {
                     style={{ fontSize: "15px", color: "#1C3E6C" }}
                     className="margin-left-1"
                   >
-                    Reliable Pet Care Services
+                    Reliable Pets Care Services
                   </div>
                   <div className=" margin-top-1 margin-left-1">
                     <Typography
@@ -56,42 +56,40 @@ export const AppFooter = () => {
                       }}
                     >
                       Contact us at: <br />
-                      0044330 043 1210 <br />
-                      Info@petshelpsquad.co.uk <br />
-                      Address:
-                      <br />
-                      36-38 Cornhill, London, England, EC3V 3NG, United Kingdom
+                      +923140912800 <br />
+                       <br />
+                      salmankhaneul@gmail.com
                     </Typography>
                   </div>
                   <div className="secondary-color secondary-title margin-left-1 margin-top-1">
                     {/* <div className="heading sub-heading blackish-color font-weight-700 margin-bottom-2 ">
                       Social Links
                     </div> */}
-                    <Link href="https://www.facebook.com/petshelpsquad">
+                    <Link href="https://www.facebook.com">
                       <img src="../icons/Facebook.svg" alt="facebook"></img>
                     </Link>
-                    <Link href="https://www.linkedin.com/company/petshelpsquad">
+                    <Link href="https://www.linkedin.com">
                       <img
                         src="../icons/Inkedin.svg"
                         alt="LinkedIn"
                         className="margin-left-1"
                       ></img>
                     </Link>
-                    <Link href="https://x.com/Petshelpsquad">
+                    <Link href="https://x.com/">
                       <img
                         src="../icons/Twitter.svg"
                         alt="Twitter"
                         className="margin-left-1"
                       ></img>
                     </Link>
-                    <Link href="https://www.youtube.com/@Pets_New_Look/featured">
+                    <Link href="https://www.youtube.com/">
                       <img
                         src="../icons/youtube.svg"
                         alt="youtube"
                         className="margin-left-1"
                       ></img>
                     </Link>
-                    <Link href="https://www.instagram.com/petshelpsquad/">
+                    <Link href="https://www.instagram.com/">
                       <img
                         src="../icons/Instagaram.svg"
                         alt="instagram"
@@ -112,7 +110,7 @@ export const AppFooter = () => {
               <Divider sx={{ bgcolor: "rgba(193, 193, 199, 0.18)" }} />
               <div className="footer-end margin-top-2-5 flex justify-space-around margin-bottom-2">
                 <div className="footer">
-                  Copyright@ Pets Help Squad, All rights reserved
+                  Copyright@ Pets Care, All rights reserved
                 </div>
               </div>
             </Grid>

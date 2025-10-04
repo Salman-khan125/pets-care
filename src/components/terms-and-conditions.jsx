@@ -71,7 +71,7 @@ function TermsAndConditions() {
           <FiberManualRecordIcon style={{ fontSize: 12 }} /> "We", "us", "our" :{" "}
           {""}
           <Typography variant="p" sx={{ fontSize: "18px", color: "#111827", fontWeight:400 }}>
-            Refers to Pets Help Squad is operated by Pay io Services LTD.
+            Refers to Pets Care is operated by Pay io Services LTD.
           </Typography>
         </Typography>
         <Typography
@@ -122,7 +122,7 @@ function TermsAndConditions() {
         >
           <FiberManualRecordIcon style={{ fontSize: 12 }} /> "Services" : {""}
           <Typography variant="p" sx={{ fontSize: "18px", color: "#111827", fontWeight:400 }}>
-            Refers to all services offered through Pets Help Squad is operated
+            Refers to all services offered through Pets Care is operated
             by Pay io Services LTD, including grooming, pet sitting, veterinary
             services, and product sales.
           </Typography>
@@ -495,7 +495,7 @@ function TermsAndConditions() {
           <FiberManualRecordIcon style={{ fontSize: 12 }} /> Ownership : {""}
           <Typography variant="p" sx={{ fontSize: "18px", color: "#111827", fontWeight:400 }}>
             All content on our website, including text, graphics, logos, and
-            images, is the property of Pets Help Squad or our licensors.
+            images, is the property of Pets Care or our licensors.
           </Typography>
         </Typography>
         <Typography

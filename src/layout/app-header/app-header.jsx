@@ -23,16 +23,16 @@ const menu = [
     onClick: () => {},
     href: "services",
   },
-  // {
-  //   name: "Pricing",
-  //   onClick: () => {},
-  //   href: "pricing",
-  // },
   {
-    name: "Careers",
+    name: "Pricing",
     onClick: () => {},
-    href: "career",
+    href: "pricing",
   },
+  // {
+  //   name: "Careers",
+  //   onClick: () => {},
+  //   href: "career",
+  // },
   {
     name: "Contact Us",
     onClick: () => {},

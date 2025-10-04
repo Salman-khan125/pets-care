@@ -18,7 +18,7 @@ function Careermain() {
               marginTop: "20px",
             }}
           >
-            Careers at Pets Help Squad
+            Careers at Pets Care
           </Typography>
           <Typography
             sx={{
@@ -44,7 +44,7 @@ function Careermain() {
               fontWeight: 500,
             }}
           >
-            At Pets Help Squad, we’re passionate about providing top-quality
+            At Pets Care, we’re passionate about providing top-quality
             care for pets across the UK. Our mission is to create a community of
             dedicated professionals who share our commitment to enhancing the
             lives of pets and their owners. If you’re enthusiastic,
@@ -93,7 +93,7 @@ function Careermain() {
               marginTop: "20px",
             }}
           >
-            Careers at Pets Help Squad
+            Careers at Pets Care
           </Typography>
           <Typography
             sx={{
@@ -121,7 +121,7 @@ function Careermain() {
               fontWeight: 400,
             }}
           >
-            At Pets Help Squad, we’re passionate about providing top-quality
+            At Pets Care, we’re passionate about providing top-quality
             care for pets across the UK. Our mission is to create a community of
             dedicated professionals who share our commitment to enhancing the
             lives of pets and their owners. If you’re enthusiastic,

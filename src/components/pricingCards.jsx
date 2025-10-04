@@ -21,7 +21,7 @@ const MostPopular = [
   },
   {
     decription:
-      "In-depth pet caregiver training resources, including videos, articles, and online courses..",
+      "In-depth pets Care giver training resources, including videos, articles, and online courses..",
     id: 3,
   },
 ];
@@ -39,7 +39,7 @@ const Basic = [
   },
   {
     decription:
-      "Access to community forums and basic training resources for pet caregivers.",
+      "Access to community forums and basic training resources for pets Caregivers.",
     id: 3,
   },
   {
@@ -50,7 +50,7 @@ const Basic = [
 const Pro = [
   {
     decription:
-      "All features of the Pet Care Plus Plan.Limited access to pet services: basic grooming services and pet clinics.",
+      "All features of the pets Care Plus Plan.Limited access to pet services: basic grooming services and pet clinics.",
 
     id: 1,
   },

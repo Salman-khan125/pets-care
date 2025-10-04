@@ -72,7 +72,7 @@ function Groomer({ signUpUrl }) {
           <div style={lineStyle}></div>
         </Typography>
         <Typography className="primary-color font-weight-400 font-family-Work">
-          Welcome to Pet Help Squad groomer platform! Create your account,
+          Welcome to Pets Care groomer platform! Create your account,
           showcase your identity, and let's bring your cinematic visions to
           life.
         </Typography>
@@ -231,7 +231,7 @@ function Groomer({ signUpUrl }) {
                 className=" font-weight-400 font-family-plus text-align-c"
                 textAlign="center"
               >
-                By continuing to create account you are agree to Pet Help Squad{" "}
+                By continuing to create account you are agree to Pets Care{" "}
                 <br />
                 <Link
                   href="/terms-and-conditions"

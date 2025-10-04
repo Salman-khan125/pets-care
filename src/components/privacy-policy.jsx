@@ -523,14 +523,14 @@ function PrivacyPolicy() {
           variant="p"
           sx={{ fontSize: "18px", color: "#111827", fontWeight: 400 }}
         >
-          Pets Help Squad International House, 36-38 Cornhill, London, England,
+          Pets Care International House, 36-38 Cornhill, London, England,
           EC3V 3NG, United Kingdom
         </Typography>
         <Typography
           variant="p"
           sx={{ fontSize: "18px", color: "#111827", fontWeight: 400 }}
         >
-          Thank you for trusting Pets Help Squad is operated by Pay io Services
+          Thank you for trusting Pets Care is operated by Pay io Services
           LTD with your personal information.
         </Typography>
       </Box>

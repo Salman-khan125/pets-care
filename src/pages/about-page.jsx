@@ -20,7 +20,7 @@ export default function About() {
           textAlign: "center",
         }}
       >
-        Paws-Itively Complete Pet Care Solutions
+        Paws-Itively Complete Pets Care Solutions
       </Typography>
       <AboutUsPawsSection />
       <AboutUsMission />

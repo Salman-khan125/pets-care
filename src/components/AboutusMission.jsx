@@ -44,7 +44,7 @@ function AboutUsMission() {
               Our vision is to connect all pet owners and their dogs onto one
               platform, where they can locate all associated services in one
               app. It was created with all the wants and requirements of pets in
-              mind. Pets Help Squad is possibly the best one-stop shop for
+              mind. Pets Care is possibly the best one-stop shop for
               finding the best services for your pet. The product will help to
               create a future where humans and their pets may live together in
               harmony for the benefit of all.
@@ -87,7 +87,7 @@ function AboutUsMission() {
                 Our vision is to connect all pet owners and their dogs onto one
                 platform, where they can locate all associated services in one
                 app. It was created with all the wants and requirements of pets
-                in mind. Pets Help Squad is possibly the best one-stop shop for
+                in mind. Pets Care is possibly the best one-stop shop for
                 finding the best services for your pet. The product will help to
                 create a future where humans and their pets may live together in
                 harmony for the benefit of all.
